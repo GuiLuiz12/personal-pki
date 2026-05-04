@@ -1,0 +1,20 @@
+[ req ]
+default_bits = 4096
+prompt = no
+default_md = sha256
+distinguished_name = dn
+x509_extensions = v3_ca
+
+[ dn ]
+C = BR
+ST = Sao Paulo
+L = Sao Paulo
+O = Laboratorio PKI Local
+OU = Autoridade Certificadora
+CN = Personal PKI Root CA
+
+[ v3_ca ]
+subjectKeyIdentifier = hash
+authorityKeyIdentifier = keyid:always,issuer
+basicConstraints = critical, CA:true
+keyUsage = critical, keyCertSign, cRLSign
